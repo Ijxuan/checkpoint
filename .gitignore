@@ -2,7 +2,7 @@
 # Copy only models intended for the test machine into publish/.
 .history
 # TensorBoard 日志动辄上百 MB，会超过 GitHub 单文件 100MB 限制，不入库
-*.tfevents.*
+# *.tfevents.*
 publish/Nov10_18-02-10_smoke_minich/events.out.tfevents.1794304930.jxgm.115646.0
 !README.md
 !.gitignore
@@ -21,3 +21,4 @@ publish/Nov10_18-02-10_smoke_minich/events.out.tfevents.1794304930.jxgm.115646.0
 !publish/Sep14_17-56-46_smoke_minich/exported/policies/
 !publish/Sep14_17-56-46_smoke_minich/exported/policies/model_1000.jit
 !publish/Sep14_17-56-46_smoke_minich/exported/policies/latest.jit
+publish/Dec04_14-33-11_smoke_minich/events.out.tfevents.1796365991.jxgm.4183.0
